@@ -16,6 +16,18 @@ and monitoring security events in real time.
 *Local mock-mode demonstration using synthetic data
 to evaluate prompt injection detection, data loss
 prevention, and role-based access enforcement.*
+
+## Security Demonstrations
+
+### Prompt Injection Detection
+![Prompt Injection](prompt-injection.png)
+
+### Role-Based Access Control
+![Access Control](access-control.png)
+
+### Sensitive Data Protection
+![Data Protection](data-protection.png)
+
 ## What you can demonstrate
 
 - Authenticate a request and enforce a server-side reference-context boundary before model invocation.

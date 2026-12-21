@@ -174,6 +174,15 @@ Dockerfile             Non-root gateway/dashboard image
 - [Illustrative security control mapping](docs/control-mapping.md)
 - [Validation results](docs/validation.md)
 
+## Development & Validation
+
+- 21 automated tests passed
+- 6 synthetic API regression scenarios passed
+- Local FastAPI gateway and Streamlit dashboard
+  demonstrated successfully in mock mode
+- NIST AI RMF, OWASP and MITRE ATLAS alignment
+- MIT-licensed, open-source prototype
+
 ## Roadmap
 
 - Per-user OIDC identities, tenant isolation and secret rotation

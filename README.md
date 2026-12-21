@@ -5,7 +5,17 @@
 A local-first AI security gateway for exploring layered policy enforcement around large language models. Built as an independent synthetic-data security architecture portfolio project.
 
 > **Scope:** experimental starter, not a production security product. Never use real credentials, personal information, employer records or classified material. The mock backend performs no inference; heuristic controls are intentionally limited.
+## Security Operations Dashboard
 
+AEGIS provides an interactive security console for
+evaluating AI requests, enforcing security policies,
+and monitoring security events in real time.
+
+![AEGIS Security Dashboard](security-dashboard.png)
+
+*Local mock-mode demonstration using synthetic data
+to evaluate prompt injection detection, data loss
+prevention, and role-based access enforcement.*
 ## What you can demonstrate
 
 - Authenticate a request and enforce a server-side reference-context boundary before model invocation.

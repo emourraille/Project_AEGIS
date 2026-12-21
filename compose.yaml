@@ -1,0 +1,28 @@
+services:
+  gateway:
+    build: .
+    env_file: .env
+    environment:
+      AEGIS_OLLAMA_URL: http://ollama:11434
+      AEGIS_DATABASE: /app/data/aegis.sqlite3
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - audit:/app/data
+  dashboard:
+    build: .
+    command: ["streamlit", "run", "dashboard/app.py", "--server.address=0.0.0.0", "--server.port=8501", "--browser.gatherUsageStats=false"]
+    environment:
+      AEGIS_API_URL: http://gateway:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      - gateway
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ollama"]
+    volumes:
+      - models:/root/.ollama
+volumes:
+  audit:
+  models:
